@@ -1,0 +1,7 @@
+[
+  {"start": "2024-07-15T16:00:00Z", "end": "2024-07-15T17:00:00Z", "energyKWh": -0.5, "summaryLevel": "hour", "units": "kWh", "soc_percent": 80.0},
+  {"start": "2024-07-15T17:00:00Z", "end": "2024-07-15T18:00:00Z", "energyKWh": -0.8, "summaryLevel": "hour", "units": "kWh", "soc_percent": 72.0},
+  {"start": "2024-07-15T18:00:00Z", "end": "2024-07-15T19:00:00Z", "energyKWh": -0.8, "summaryLevel": "hour", "units": "kWh", "soc_percent": 64.0},
+  {"start": "2024-07-15T19:00:00Z", "end": "2024-07-15T20:00:00Z", "energyKWh": 0.0, "summaryLevel": "hour", "units": "kWh", "missing": true}
+]
+

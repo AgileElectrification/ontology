@@ -1,0 +1,10 @@
+{
+  "timeOfUse": {
+    "periods": [
+      {"name": "peak", "startHour": 16, "endHour": 21, "rateCentsPerKWh": 58.0, "dayTypes": ["weekday", "weekend"], "months": [6,7,8,9]},
+      {"name": "off",  "startHour": 0,  "endHour": 16, "rateCentsPerKWh": 31.0, "dayTypes": ["weekday", "weekend"], "months": [1,2,3,4,5,6,7,8,9,10,11,12]},
+      {"name": "off2", "startHour": 21, "endHour": 24, "rateCentsPerKWh": 31.0, "dayTypes": ["weekday", "weekend"], "months": [1,2,3,4,5,6,7,8,9,10,11,12]}
+    ]
+  }
+}
+

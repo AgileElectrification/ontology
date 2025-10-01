@@ -1,0 +1,34 @@
+{
+  "tariff": {
+    "tariffId": 12345,
+    "masterTariffId": 12345,
+    "tariffCode": "EV-A",
+    "tariffName": "Residential EV A",
+    "lseId": 999,
+    "lseName": "PG&E",
+    "territoryId": 88,
+    "serviceType": "ELECTRICITY",
+    "customerClass": "RESIDENTIAL",
+    "effectiveDate": "2024-01-01T00:00:00Z",
+    "endDate": null,
+    "active": true,
+    "hasTimeOfUseRates": true,
+    "hasTieredRates": false,
+    "isVariableRate": false,
+    "isNetMeteringEligible": true,
+    "properties": [
+      {"id": 1, "key": "baselineTerritory", "value": "X", "displayName": "Baseline Territory"}
+    ],
+    "tariffRates": [
+      {
+        "tariffRateId": 1001,
+        "rateName": "Customer Charge",
+        "chargeType": "FIXED_PRICE",
+        "chargePeriod": "MONTHLY",
+        "rateUnit": "$",
+        "tariffRateBands": [{"tariffRateBandId": 2001, "rateAmount": 10.0}]
+      }
+    ]
+  }
+}
+

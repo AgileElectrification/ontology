@@ -1,0 +1,14 @@
+{
+  "events": [
+    {
+      "asset_id": "BAT-42",
+      "program_id": "DR-PROG-1",
+      "start": "2024-07-15T17:00:00Z",
+      "end": "2024-07-15T21:00:00Z",
+      "setpoint_kw": -3.5,
+      "priority": 10,
+      "idempotency_key": "evt-abc-123"
+    }
+  ]
+}
+
